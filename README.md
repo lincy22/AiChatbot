@@ -1,11 +1,5 @@
 # Gym AI Assistant - Backend API
 
-[![Node.js](https://img.shields.io/badge/Node.js-v18%2B-green.svg)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-4.x-blue.svg)](https://expressjs.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-blue)](https://www.postgresql.org/)
-[![OpenRouter API](https://img.shields.io/badge/OpenRouter-API-purple)](https://openrouter.ai/)
-[![ES Modules](https://img.shields.io/badge/ES_Modules-Enabled-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
-
 A high-performance, modular **Express.js backend** for an AI-powered Gym Trainer & Nutrition Coach. This service handles user queries regarding workouts, dietary plans, macro counts, and fitness advice by interfacing with **OpenRouter API** and persisting chat histories in a **PostgreSQL** database.
 
 ---
