@@ -16,7 +16,6 @@ A high-performance, modular **Express.js backend** for an AI-powered Gym Trainer
   - [Environment Setup](#environment-setup)
   - [Running the Server](#running-the-server)
 - [API Documentation](#-api-documentation)
-- [Project Structure](#-project-structure)
 - [License](#-license)
 
 ---
