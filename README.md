@@ -28,6 +28,7 @@ A high-performance, modular **Express.js backend** for an AI-powered Gym Trainer
 -  **Chat History API**: Retrieve complete chat histories sorted by creation timestamp.
 -  **CORS & JSON Enabled**: Ready to seamlessly connect with mobile apps (Flutter / React Native) and web frontends.
 -  **Clean Modular Architecture**: Separated into controllers, routes, services, and configurations for scalability and maintainability.
+-  **Clean Modular Architecture**: Separated into controllers, routes, services, and configurations for scalability and maintainability.
 
 ---
 
